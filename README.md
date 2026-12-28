@@ -29,8 +29,8 @@ OOJOO FARM helps anyone grow vegetables, herbs and fruit at home.
 
 You need two phones:
 
-- **Your own phone** runs the **Master** app. You check on your plants, get alerts and talk with neighbors here.
-- **A spare phone** sits next to the plants and runs the **Farmer** app. Its camera watches the plants all day and tells you when something needs attention.
+- **Your own phone** runs the **Master** app — an Android app, or a web version on iPhone. You check on your plants, get alerts and talk with neighbors here.
+- **A spare Android phone** sits next to the plants and runs the **Farmer** app. Its camera watches the plants all day and tells you when something needs attention.
 
 That drawer phone you no longer use becomes a gardener that never forgets to look.
 
@@ -58,7 +58,7 @@ Your exact address is never shown. Posts carry only your general area.
 
 ## Get started in 5 minutes
 
-1. Install **Master** on your phone and **Farmer** on the spare phone. → [Download](docs/download.md)
+1. Install **Master** on your phone (Android app, or the web version on iPhone) and **Farmer** on the spare Android phone. → [Download](docs/download.md)
 2. In Master, open the **Farmers** tab and tap **＋**. It shows a 6-digit pairing code.
 3. Type that code into the Farmer app. The two phones are now connected.
 4. Stand the Farmer phone where its camera can see your plants.
@@ -76,7 +76,7 @@ No extra equipment is needed to start. If you later add a small water valve or a
 
 ## Good to know
 
-- The apps are for **Android**. There is no iPhone version.
+- **Master** runs on Android (app) and on iPhone (web version, opened in Safari — no App Store needed). **Farmer** and **Beyond Farmer** are Android-only, so the phone that watches the plants must be an Android phone.
 - The plant-health readings are a helper, not a guarantee. Look at your plants yourself too.
 - These are early builds. Please expect rough edges.
 

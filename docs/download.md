@@ -6,15 +6,27 @@
 
 | App | Install it on | What it does | File | Size | Android version |
 |---|---|---|---|---|---|
-| **Master** | Your own phone | Check plants, get alerts, neighbors and sharing, family farm | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 19.6 MB | 8.0 or later |
-| **Farmer** | The phone next to the plants | Watches the plants with its camera and helps with watering | [oojoo-farm-farmer.apk](../apk/oojoo-farm-farmer.apk) | 47.9 MB | 7.0 or later |
-| **Beyond Farmer** | The phone next to the plants | Everything in Farmer, plus a self-deciding farmer, voice, and wind care | [oojoo-farm-beyond-farmer.apk](../apk/oojoo-farm-beyond-farmer.apk) | 62.5 MB | 7.0 or later |
+| **Master** | Your own phone — Android app, or iPhone web version (see below) | Check plants, get alerts, neighbors and sharing, family farm | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 19.6 MB | 8.0 or later |
+| **Farmer** | The Android phone next to the plants | Watches the plants with its camera and helps with watering | [oojoo-farm-farmer.apk](../apk/oojoo-farm-farmer.apk) | 47.9 MB | 7.0 or later |
+| **Beyond Farmer** | The Android phone next to the plants | Everything in Farmer, plus a self-deciding farmer, voice, and wind care | [oojoo-farm-beyond-farmer.apk](../apk/oojoo-farm-beyond-farmer.apk) | 62.5 MB | 7.0 or later |
 
 - **New here? Master + Farmer** is all you need.
 - **Only one of Farmer and Beyond Farmer** can be on a phone. They take the same place, so remove one before installing the other.
 - Beyond Farmer includes experimental features. See [how it differs](features.md#how-is-beyond-farmer-different).
 
 Version: 1.0.2026112402 · Built: 2026-12-28
+
+## iPhone — the web version of Master
+
+On iPhone, Master runs as a **web app**. There is nothing to download from an App Store:
+
+1. Open the OOJOO FARM web address in **Safari** on your iPhone.
+2. Tap the **Share** button and choose **Add to Home Screen**.
+3. The OOJOO FARM icon appears on your home screen and opens like an app.
+
+The web address will be added to this page when the service opens.
+
+**Farmer has no iPhone version.** iOS pauses camera apps that run in the background, so a phone that watches plants all day has to be an Android phone. The web version of Master connects to your Android Farmer just like the Android Master app does.
 
 ## How to install
 
@@ -60,7 +72,7 @@ Use these to confirm a download is complete. The full list is in [SHA256SUMS.txt
 ## Questions
 
 **Does it work on iPhone?**
-No. Only Android is supported for now.
+Master does — as the web version described above. Farmer and Beyond Farmer are Android-only, so the plant-watching phone must be an Android phone.
 
 **What if I have only one phone?**
 You can install Master alone and use the neighbors and sharing features. To have your plants watched automatically you need a second phone for Farmer.

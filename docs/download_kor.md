@@ -6,15 +6,27 @@
 
 | 앱 | 설치할 폰 | 하는 일 | 파일 | 크기 | 필요한 안드로이드 |
 |---|---|---|---|---|---|
-| **Master** | 내 폰 | 식물 확인, 알림, 이웃·나눔, 가족 공유 | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 19.6MB | 8.0 이상 |
-| **Farmer** | 식물 옆에 둘 폰 | 카메라로 식물을 지켜보고 물 주기를 돕습니다 | [oojoo-farm-farmer.apk](../apk/oojoo-farm-farmer.apk) | 47.9MB | 7.0 이상 |
-| **Beyond Farmer** | 식물 옆에 둘 폰 | Farmer 의 모든 기능 + 스스로 판단하는 자율 농부, 음성, 바람 관리 | [oojoo-farm-beyond-farmer.apk](../apk/oojoo-farm-beyond-farmer.apk) | 62.5MB | 7.0 이상 |
+| **Master** | 내 폰 — 안드로이드 앱, 또는 아이폰 웹 버전(아래 참고) | 식물 확인, 알림, 이웃·나눔, 가족 공유 | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 19.6MB | 8.0 이상 |
+| **Farmer** | 식물 옆에 둘 안드로이드 폰 | 카메라로 식물을 지켜보고 물 주기를 돕습니다 | [oojoo-farm-farmer.apk](../apk/oojoo-farm-farmer.apk) | 47.9MB | 7.0 이상 |
+| **Beyond Farmer** | 식물 옆에 둘 안드로이드 폰 | Farmer 의 모든 기능 + 스스로 판단하는 자율 농부, 음성, 바람 관리 | [oojoo-farm-beyond-farmer.apk](../apk/oojoo-farm-beyond-farmer.apk) | 62.5MB | 7.0 이상 |
 
 - **처음이라면 Master + Farmer** 두 개면 충분합니다.
 - **Farmer 와 Beyond Farmer 는 한 폰에 둘 중 하나만** 설치할 수 있습니다. 같은 자리를 쓰는 앱이라서, 바꾸려면 먼저 깔린 것을 지워야 합니다.
 - Beyond Farmer 는 실험 기능이 들어 있는 버전입니다. 차이는 [기능 소개](features_kor.md#beyond-farmer-는-무엇이-다른가요)에서 볼 수 있습니다.
 
 버전: 1.0.2026112402 · 빌드 날짜: 2026-12-28
+
+## 아이폰 — Master 웹 버전
+
+아이폰에서 Master 는 **웹 버전**으로 씁니다. App Store 에서 받을 것은 없습니다.
+
+1. 아이폰 **Safari** 에서 OOJOO FARM 웹 주소를 엽니다.
+2. 하단 **공유 버튼**을 누르고 **"홈 화면에 추가"** 를 선택합니다.
+3. 홈 화면에 OOJOO FARM 아이콘이 생기고, 탭하면 앱처럼 열립니다.
+
+웹 주소는 서비스가 정식으로 열릴 때 이 페이지에 추가됩니다.
+
+**Farmer 는 아이폰용이 없습니다.** iOS 는 백그라운드에서 카메라 앱을 멈추기 때문에, 하루 종일 식물을 지켜볼 폰은 안드로이드 폰이어야 합니다. Master 웹 버전은 안드로이드 Master 앱과 똑같이 안드로이드 Farmer 에 연결됩니다.
 
 ## 설치 방법
 
@@ -60,7 +72,7 @@ Farmer 폰은 계속 켜 두는 폰입니다. **충전기에 꽂아 두고**, �
 ## 자주 묻는 질문
 
 **아이폰에서도 되나요?**
-아니요. 지금은 안드로이드만 지원합니다.
+Master 는 됩니다 — 위에 설명한 웹 버전으로 씁니다. Farmer 와 Beyond Farmer 는 안드로이드 전용이라, 식물을 지켜볼 폰은 안드로이드 폰이어야 합니다.
 
 **폰이 한 대뿐이면요?**
 Master 만 설치해도 이웃·나눔 기능은 쓸 수 있습니다. 식물을 자동으로 지켜보려면 Farmer 를 설치할 폰이 한 대 더 필요합니다.
