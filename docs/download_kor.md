@@ -6,15 +6,15 @@
 
 | 앱 | 설치할 폰 | 하는 일 | 파일 | 크기 | 필요한 안드로이드 |
 |---|---|---|---|---|---|
-| **Master** | 내 폰 — 안드로이드 앱, 또는 아이폰 웹 버전(아래 참고) | 식물 확인, 알림, 이웃·나눔, 가족 공유 | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 19.6MB | 8.0 이상 |
-| **Farmer** | 식물 옆에 둘 안드로이드 폰 | 카메라로 식물을 지켜보고 물 주기를 돕습니다 | [oojoo-farm-farmer.apk](../apk/oojoo-farm-farmer.apk) | 47.9MB | 7.0 이상 |
-| **Beyond Farmer** | 식물 옆에 둘 안드로이드 폰 | Farmer 의 모든 기능 + 스스로 판단하는 자율 농부, 음성, 바람 관리 | [oojoo-farm-beyond-farmer.apk](../apk/oojoo-farm-beyond-farmer.apk) | 62.5MB | 7.0 이상 |
+| **Master** | 내 폰 — 안드로이드 앱, 또는 아이폰 웹 버전(아래 참고) | 식물 확인, 알림, 이웃·나눔, 가족 공유 | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 20.0MB | 8.0 이상 |
+| **Farmer** | 식물 옆에 둘 안드로이드 폰 | 카메라로 식물을 지켜보고 물 주기를 돕습니다 | [oojoo-farm-farmer.apk](../apk/oojoo-farm-farmer.apk) | 48.0MB | 7.0 이상 |
+| **Beyond Farmer** | 식물 옆에 둘 안드로이드 폰 | Farmer 의 모든 기능 + 스스로 판단하는 자율 농부, 음성, 바람 관리 | [oojoo-farm-beyond-farmer.apk](../apk/oojoo-farm-beyond-farmer.apk) | 62.8MB | 7.0 이상 |
 
 - **처음이라면 Master + Farmer** 두 개면 충분합니다.
 - **Farmer 와 Beyond Farmer 는 한 폰에 둘 중 하나만** 설치할 수 있습니다. 같은 자리를 쓰는 앱이라서, 바꾸려면 먼저 깔린 것을 지워야 합니다.
 - Beyond Farmer 는 실험 기능이 들어 있는 버전입니다. 차이는 [기능 소개](features_kor.md#beyond-farmer-는-무엇이-다른가요)에서 볼 수 있습니다.
 
-버전: 1.0.2026112402 · 빌드 날짜: 2026-12-28
+버전: 1.0.2026112402 · 빌드 날짜: 2026-12-31
 
 ## 아이폰 — Master 웹 버전
 
@@ -65,9 +65,9 @@ Farmer 폰은 계속 켜 두는 폰입니다. **충전기에 꽂아 두고**, �
 
 | 파일 | SHA-256 |
 |---|---|
-| oojoo-farm-master.apk | `e0ff7ca4bed42e3e01e36545322e35cddd9b24064c5c0c6a5ff9ba9d11525435` |
-| oojoo-farm-farmer.apk | `8eb4a7c1d5ca7eed55680b9014db5573e1545c7ba151ef21c1dd8771c14464c5` |
-| oojoo-farm-beyond-farmer.apk | `f630d7452c01bea5fc4e79d1930487ba3d79933768a0777b010205ed1f220d14` |
+| oojoo-farm-master.apk | `2e5d047210088e60e07e5687a70d4b56d2beecc0019c04dea0bf28f32ef48b47` |
+| oojoo-farm-farmer.apk | `dbb34786800ca3a057de64c810c69ff9b155b79fa09f11dd2545fc75d3609227` |
+| oojoo-farm-beyond-farmer.apk | `3e7648750560eda70a2b7a1235ac929be02a924e134b2a882c3d371f3188ebf4` |
 
 ## 자주 묻는 질문
 

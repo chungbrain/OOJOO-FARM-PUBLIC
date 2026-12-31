@@ -6,15 +6,15 @@
 
 | App | Install it on | What it does | File | Size | Android version |
 |---|---|---|---|---|---|
-| **Master** | Your own phone — Android app, or iPhone web version (see below) | Check plants, get alerts, neighbors and sharing, family farm | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 19.6 MB | 8.0 or later |
-| **Farmer** | The Android phone next to the plants | Watches the plants with its camera and helps with watering | [oojoo-farm-farmer.apk](../apk/oojoo-farm-farmer.apk) | 47.9 MB | 7.0 or later |
-| **Beyond Farmer** | The Android phone next to the plants | Everything in Farmer, plus a self-deciding farmer, voice, and wind care | [oojoo-farm-beyond-farmer.apk](../apk/oojoo-farm-beyond-farmer.apk) | 62.5 MB | 7.0 or later |
+| **Master** | Your own phone — Android app, or iPhone web version (see below) | Check plants, get alerts, neighbors and sharing, family farm | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 20.0 MB | 8.0 or later |
+| **Farmer** | The Android phone next to the plants | Watches the plants with its camera and helps with watering | [oojoo-farm-farmer.apk](../apk/oojoo-farm-farmer.apk) | 48.0 MB | 7.0 or later |
+| **Beyond Farmer** | The Android phone next to the plants | Everything in Farmer, plus a self-deciding farmer, voice, and wind care | [oojoo-farm-beyond-farmer.apk](../apk/oojoo-farm-beyond-farmer.apk) | 62.8 MB | 7.0 or later |
 
 - **New here? Master + Farmer** is all you need.
 - **Only one of Farmer and Beyond Farmer** can be on a phone. They take the same place, so remove one before installing the other.
 - Beyond Farmer includes experimental features. See [how it differs](features.md#how-is-beyond-farmer-different).
 
-Version: 1.0.2026112402 · Built: 2026-12-28
+Version: 1.0.2026112402 · Built: 2026-12-31
 
 ## iPhone — the web version of Master
 
@@ -65,9 +65,9 @@ Use these to confirm a download is complete. The full list is in [SHA256SUMS.txt
 
 | File | SHA-256 |
 |---|---|
-| oojoo-farm-master.apk | `e0ff7ca4bed42e3e01e36545322e35cddd9b24064c5c0c6a5ff9ba9d11525435` |
-| oojoo-farm-farmer.apk | `8eb4a7c1d5ca7eed55680b9014db5573e1545c7ba151ef21c1dd8771c14464c5` |
-| oojoo-farm-beyond-farmer.apk | `f630d7452c01bea5fc4e79d1930487ba3d79933768a0777b010205ed1f220d14` |
+| oojoo-farm-master.apk | `2e5d047210088e60e07e5687a70d4b56d2beecc0019c04dea0bf28f32ef48b47` |
+| oojoo-farm-farmer.apk | `dbb34786800ca3a057de64c810c69ff9b155b79fa09f11dd2545fc75d3609227` |
+| oojoo-farm-beyond-farmer.apk | `3e7648750560eda70a2b7a1235ac929be02a924e134b2a882c3d371f3188ebf4` |
 
 ## Questions
 
