@@ -6,7 +6,7 @@
 
 | App | Install it on | What it does | File | Size | Android version |
 |---|---|---|---|---|---|
-| **Master** | Your own phone — Android app, or iPhone web version (see below) | Check plants, get alerts, neighbors and sharing, family farm | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 20.0 MB | 8.0 or later |
+| **Master** | Your own phone — Android app, or iPhone web version (see below) | Check plants, get alerts, neighbors and sharing, family farm | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 22.4 MB | 8.0 or later |
 | **Farmer** | The Android phone next to the plants | Watches the plants with its camera and helps with watering | [oojoo-farm-farmer.apk](../apk/oojoo-farm-farmer.apk) | 48.0 MB | 7.0 or later |
 | **Beyond Farmer** | The Android phone next to the plants | Everything in Farmer, plus a self-deciding farmer, voice, and wind care | [oojoo-farm-beyond-farmer.apk](../apk/oojoo-farm-beyond-farmer.apk) | 62.8 MB | 7.0 or later |
 
@@ -65,7 +65,7 @@ Use these to confirm a download is complete. The full list is in [SHA256SUMS.txt
 
 | File | SHA-256 |
 |---|---|
-| oojoo-farm-master.apk | `2e5d047210088e60e07e5687a70d4b56d2beecc0019c04dea0bf28f32ef48b47` |
+| oojoo-farm-master.apk | `11e56c73f0c3dbf8358644b54b6a5c5128306381c417c8da9c8fd25c5b3ca702` |
 | oojoo-farm-farmer.apk | `dbb34786800ca3a057de64c810c69ff9b155b79fa09f11dd2545fc75d3609227` |
 | oojoo-farm-beyond-farmer.apk | `3e7648750560eda70a2b7a1235ac929be02a924e134b2a882c3d371f3188ebf4` |
 

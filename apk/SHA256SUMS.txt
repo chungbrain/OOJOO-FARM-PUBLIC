@@ -1,3 +1,3 @@
 3e7648750560eda70a2b7a1235ac929be02a924e134b2a882c3d371f3188ebf4  oojoo-farm-beyond-farmer.apk
 dbb34786800ca3a057de64c810c69ff9b155b79fa09f11dd2545fc75d3609227  oojoo-farm-farmer.apk
-2e5d047210088e60e07e5687a70d4b56d2beecc0019c04dea0bf28f32ef48b47  oojoo-farm-master.apk
+11e56c73f0c3dbf8358644b54b6a5c5128306381c417c8da9c8fd25c5b3ca702  oojoo-farm-master.apk

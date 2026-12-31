@@ -6,7 +6,7 @@
 
 | 앱 | 설치할 폰 | 하는 일 | 파일 | 크기 | 필요한 안드로이드 |
 |---|---|---|---|---|---|
-| **Master** | 내 폰 — 안드로이드 앱, 또는 아이폰 웹 버전(아래 참고) | 식물 확인, 알림, 이웃·나눔, 가족 공유 | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 20.0MB | 8.0 이상 |
+| **Master** | 내 폰 — 안드로이드 앱, 또는 아이폰 웹 버전(아래 참고) | 식물 확인, 알림, 이웃·나눔, 가족 공유 | [oojoo-farm-master.apk](../apk/oojoo-farm-master.apk) | 22.4MB | 8.0 이상 |
 | **Farmer** | 식물 옆에 둘 안드로이드 폰 | 카메라로 식물을 지켜보고 물 주기를 돕습니다 | [oojoo-farm-farmer.apk](../apk/oojoo-farm-farmer.apk) | 48.0MB | 7.0 이상 |
 | **Beyond Farmer** | 식물 옆에 둘 안드로이드 폰 | Farmer 의 모든 기능 + 스스로 판단하는 자율 농부, 음성, 바람 관리 | [oojoo-farm-beyond-farmer.apk](../apk/oojoo-farm-beyond-farmer.apk) | 62.8MB | 7.0 이상 |
 
@@ -65,7 +65,7 @@ Farmer 폰은 계속 켜 두는 폰입니다. **충전기에 꽂아 두고**, �
 
 | 파일 | SHA-256 |
 |---|---|
-| oojoo-farm-master.apk | `2e5d047210088e60e07e5687a70d4b56d2beecc0019c04dea0bf28f32ef48b47` |
+| oojoo-farm-master.apk | `11e56c73f0c3dbf8358644b54b6a5c5128306381c417c8da9c8fd25c5b3ca702` |
 | oojoo-farm-farmer.apk | `dbb34786800ca3a057de64c810c69ff9b155b79fa09f11dd2545fc75d3609227` |
 | oojoo-farm-beyond-farmer.apk | `3e7648750560eda70a2b7a1235ac929be02a924e134b2a882c3d371f3188ebf4` |
 
