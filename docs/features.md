@@ -61,13 +61,14 @@ The Farmer phone next to the plants watches them with its camera.
 | Growth album | One photo a day. Flip through them to watch the plant grow. |
 | Growth video | One tap turns the photos into a short video, ready to attach to a neighbor post. |
 | Alerts | Your phone is notified when health drops, water is needed or pests are suspected. |
+| Event history | The plant page charts what happened each day — watering, alerts and other events — and lists the latest records. |
 | Farm weather | Shows the weather where the farm is. |
 
 The readings happen on the Farmer phone itself, so photos do not have to be sent over the internet all the time. Watching continues even when the internet is down.
 
 > Health and pest readings are **a guide only**. Lighting and background can cause mistakes, so take a look yourself when you get an alert.
 
-Supported crops: cherry tomato, basil, lettuce, strawberry, pepper, perilla, green onion, onion, potato, sweet potato, pumpkin, zucchini, herbs and cactus. Other plants can be registered too and are checked more simply, by color.
+Supported crops: cherry tomato, tomato, basil, lettuce, strawberry, pepper, perilla, rosemary, green onion, onion, potato, sweet potato, pumpkin, zucchini, herbs and cactus. Other plants can be registered too and are checked more simply, by color.
 
 ---
 
@@ -108,6 +109,7 @@ Beyond Farmer is still experimental. If you are new, start with Farmer.
 
 | Feature | What it does |
 |---|---|
+| Email account | Sign up with an email address. A hint you write at sign-up reminds you of a forgotten password, and you can change the password anytime from the login screen. |
 | Supplies market | Browse growing supplies such as seeds, fertilizer and water valves. |
 | Harvest log | Record when and how much you harvested. |
 | Korean and English | Change the language in Settings. |
